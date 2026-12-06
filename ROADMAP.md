@@ -28,8 +28,6 @@ Telas e funcionalidades presentes no repositório, na pasta `documento/`:
 - Rastreio de pedido
 - `assets/` — imagens e recursos das telas
 
-> Observação: na raiz do repositório há também um arquivo `NEW ECOMMERCE.zip` (16,2 MB). A confirmar se o conteúdo dele é o mesmo das telas em `documento/` ou uma versão separada.
-
 ## Planejado — MVP de back-end (4º período) 🔜
 
 Etapa prevista para o 4º período do curso. **Nada abaixo foi feito ainda — é plano, não entrega.**
@@ -67,7 +65,6 @@ O time roda o front-end com a extensão Live Server do VS Code.
 
 ```text
 e-commerce/
-├── NEW ECOMMERCE.zip   # a confirmar — ver observação acima
 ├── documento/
 │   ├── index.html
 │   ├── account.html
@@ -82,6 +79,5 @@ e-commerce/
 
 ## A confirmar
 
-- Conteúdo do `NEW ECOMMERCE.zip` e se ele deve ser removido do repositório.
 - Escopo exato do MVP de back-end do 4º período (tecnologias, APIs, banco de dados).
 - Divisão de tarefas do time para a próxima etapa.
