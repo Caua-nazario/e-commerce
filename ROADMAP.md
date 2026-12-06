@@ -58,9 +58,10 @@ Os seis acima formam o time do projeto. O time se dividiu nas tarefas e nem todo
 O front-end entregue é estático (HTML, CSS e JavaScript), sem etapa de build visível no repositório.
 
 1. Clone o repositório ou baixe os arquivos.
-2. Abra `documento/index.html` no navegador.
+2. Abra a pasta do projeto no VS Code.
+3. Com a extensão Live Server instalada, abra `documento/index.html` e inicie o Live Server a partir dele.
 
-A confirmar: se os caminhos de imagens e links funcionam abrindo o arquivo direto, ou se é preciso servir a pasta com um servidor local simples.
+O time roda o front-end com a extensão Live Server do VS Code.
 
 ## Estrutura do repositório
 
