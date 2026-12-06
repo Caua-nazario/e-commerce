@@ -51,7 +51,7 @@ Projeto em equipe, da turma de ADS da UNIFESO:
 
 Os seis acima formam o time do projeto. O time se dividiu nas tarefas e nem todos atuaram em código: no histórico de commits do repositório, os autores de código visíveis são Cauã, Igor Souza e Yan (usuário `ynzmd`). As contribuições específicas de cada um — quem programou cada tela ou funcionalidade — não estão detalhadas aqui; a confirmar com o time.
 
-**Professor avaliador:** Rodrigo Braga — avaliou a apresentação do trabalho. Ele não é membro do time nem contribuidor de código do projeto.
+**Professor avaliador e orientador:** Rodrigo Braga — avaliou a apresentação do trabalho e orientou o time, sempre disponível quando o time precisou. Ele não é membro do time nem contribuidor de código do projeto.
 
 ## Como rodar o front-end atual
 
